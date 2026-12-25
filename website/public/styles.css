@@ -1098,6 +1098,7 @@ h1 span {
 
 .steps code {
   font-size: 0.9em;
+  overflow-wrap: anywhere;
 }
 
 .file-new {
@@ -1525,6 +1526,13 @@ h1 span {
   .comment-head,
   .check-run {
     padding-inline: 14px;
+  }
+}
+
+/* The logo's score and the waitlist button don't both fit. */
+@media (max-width: 340px) {
+  .nav .brand-score {
+    display: none;
   }
 }
 

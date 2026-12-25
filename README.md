@@ -28,6 +28,8 @@ Commit the files to your default branch. LGTM then runs on every PR, in **shadow
 
 ## Verdicts
 
+> **Not in v0.1.0 yet:** `show_scores`, `rescore`, `shadow_blind_fraction`, the lockfile hash check, and the registry config file check are on `main` and ship with the next release. v0.1.0, which `@v0` and `go install ...@latest` give you, always shows veto and cap values and the score, and rejects a config that sets any of those three keys.
+
 Each question gives a 0–1 value. The default aggregate is the minimum over gating questions:
 
 - at or above `approve_at` (default 0.9): **approve**;

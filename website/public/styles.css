@@ -262,7 +262,7 @@ h2 {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 64px;
+  gap: 40px;
   padding-top: 88px;
   padding-bottom: 56px;
 }
@@ -302,6 +302,10 @@ h1 span {
   display: flex;
   align-items: center;
   gap: 12px;
+}
+
+.hero-actions .code-link {
+  white-space: nowrap;
 }
 
 .code-link {

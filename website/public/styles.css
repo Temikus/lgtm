@@ -287,7 +287,6 @@ h1 span {
 .hero-aside {
   display: flex;
   flex-direction: column;
-  flex-shrink: 0;
   gap: 24px;
   width: 360px;
   padding-bottom: 8px;
